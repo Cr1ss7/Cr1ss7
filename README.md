@@ -19,7 +19,7 @@
 - 🥇: Tengo conocimiento en manejar `Servidores Linux/Windows`, redes `cisco`.
 - 💻: Tengo grandes conocimientos en programacion web backend con `PHP`, `JAVA`, `C#`
 - 🐍: Conocimiento en desarrollo de script  usando lenguajes `Python` y `Bash`.
-- ☁️: Conocimiento base en infraestructura en la nube con `AWS`
+- ☁️: Conocimiento en infraestructura en la nube con `AWS` y IaC con `Terraform`
 - 📖: Me encuentro estudiando `Ingenieria en ciencias de la computación` y `Ciberseguridad`.
 <br>
 
