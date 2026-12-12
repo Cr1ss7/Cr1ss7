@@ -26,19 +26,6 @@ Dual **AWS-certified Site Reliability Engineer** based in San Salvador, El Salva
 
 <br clear="right">
 
-## 💼 Experience
-
-**Avianca** — *Site Reliability Engineer (SRE)* · `Feb 2026 – Present`
-- Administration and optimization of production clusters on **Amazon EKS** and **Istio**: lifecycle, traffic and security policies, networking, and resource tuning.
-- Automated pipelines in **GitLab CI/CD** and declarative workflows with **ArgoCD** to deploy microservices and IaC (**Terraform / CloudFormation**) on AWS.
-- Multi-cloud interconnection of **Oracle Siebel** and **Microsoft Azure** with **AWS** using **Equinix** as the central hub; deployment of **Palo Alto Networks Firewalls on AWS**.
-- Observability, proactive alerting, and root cause analysis (RCA), plus **Python** and **Bash** tooling for recurring operational tasks.
-
-**Stefanini (LifeMiles Project)** — *Infrastructure Analyst / Cloud Administrator* · `Feb 2025 – Feb 2026`
-- AWS infrastructure lifecycle management with **Terraform** and **CloudFormation**, including importing legacy infrastructure into versioned state.
-- End-to-end monitoring with **Dynatrace**, enabling proactive bottleneck detection and reducing MTTR.
-- Health, stability, networking, and security compliance of AWS environments, working closely with development teams.
-
 ## 🏅 Certifications
 
 | Certification | Issuer | Year |
