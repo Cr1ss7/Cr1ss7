@@ -11,7 +11,7 @@
 
 <br>
 
-Dual **AWS-certified Site Reliability Engineer** based in San Salvador, El Salvador, with solid experience designing, automating, and maintaining highly available distributed platforms.
+Dual **AWS-certified Site Reliability Engineer** with solid experience designing, automating, and maintaining highly available distributed platforms.
 
 - 🚀: Currently working as a `Site Reliability Engineer (SRE)` at **Avianca**.
 - ☸️: Specialized in microservices orchestration with `Kubernetes (Amazon EKS)` and `Istio Service Mesh`.
